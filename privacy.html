@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Hermes Agent</title>
+<meta name="description" content="Privacy policy for Hermes Agent, a self-hosted personal AI assistant using the operator's own Google account.">
+<style>
+  :root{
+    --bg:#0b0d10; --panel:#12161b; --text:#e8ecf1; --muted:#9aa4b2;
+    --accent:#7aa2ff; --border:#232a33;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:56px 24px 72px}
+  header{border-bottom:1px solid var(--border);padding-bottom:28px;margin-bottom:36px}
+  .brand{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .mark{
+    width:42px;height:42px;border-radius:11px;flex:0 0 auto;
+    background:linear-gradient(135deg,#7aa2ff,#9d7bff);
+    display:flex;align-items:center;justify-content:center;
+    font-weight:700;font-size:19px;color:#0b0d10;
+  }
+  h1{font-size:28px;line-height:1.25;margin:0;letter-spacing:-.02em}
+  .updated{color:var(--muted);margin:6px 0 0;font-size:15px}
+  h2{font-size:17px;margin:36px 0 12px}
+  p{margin:0 0 14px}
+  ul{margin:0 0 16px;padding-left:20px}
+  li{margin-bottom:8px}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .card{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:20px 22px;margin:16px 0}
+  .card p:last-child{margin-bottom:0}
+  footer{margin-top:52px;padding-top:24px;border-top:1px solid var(--border);color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="brand">
+      <div class="mark">H</div>
+      <h1>Privacy Policy</h1>
+    </div>
+    <p class="updated">Hermes Agent · Last updated 1 December 2026</p>
+  </header>
+
+  <p>
+    This policy describes how <strong>Hermes Agent</strong> ("the application") handles data. Hermes Agent is a
+    single-user, self-hosted assistant that runs on the operator's own personal computer and connects only to
+    the operator's own Google account.
+  </p>
+
+  <h2>1. Who operates this application</h2>
+  <p>
+    The application is operated by a single individual for personal use. It is not offered as a service to the
+    public and has no other users. The operator of the local installation is the only person who can access it,
+    and the operator is also the only person whose Google account is connected.
+  </p>
+
+  <h2>2. What data is accessed</h2>
+  <p>With the operator's explicit OAuth consent, the application may access:</p>
+  <ul>
+    <li>A Gmail mailbox — message content and metadata, read-only.</li>
+    <li>Google Calendar — event details, plus the ability to create and update events on the operator's own calendar. Write access is used only for events the operator explicitly asks the assistant to schedule or change.</li>
+    <li>Google Sheets — spreadsheets the operator explicitly opens through the application.</li>
+    <li>Google People / contacts — names and contact details, read-only.</li>
+  </ul>
+  <p>
+    No other Google data is requested. The application does not access Google Drive, Google Docs, or any account
+    other than the one that granted consent.
+  </p>
+
+  <h2>3. Where data is stored</h2>
+  <div class="card">
+    <p>
+      All data — OAuth access and refresh tokens, cached responses, and any local copies of messages or events —
+      is stored on the operator's own computer, in the application's local configuration directory.
+    </p>
+    <p>
+      There is no cloud backend operated by this project. Data is not uploaded to, mirrored on, or processed by
+      any server owned or controlled by the application's author.
+    </p>
+  </div>
+
+  <h2>4. How data is used</h2>
+  <p>
+    Data is used solely to answer the operator's own requests — for example, summarising the operator's messages,
+    listing upcoming events, creating a calendar event the operator asked it to schedule, or reading a spreadsheet
+    the operator asked about. There are no secondary uses:
+    no profiling, no advertising, no analytics, no telemetry, and no use of Google user data to train or improve
+    general-purpose machine-learning models.
+  </p>
+
+  <h2>5. Sharing and disclosure</h2>
+  <p>
+    Google user data is <strong>not sold, rented, traded, or shared</strong> with any third party, advertiser,
+    data broker, or other organisation. It is not transferred to other applications or services, except where
+    strictly required by law.
+  </p>
+  <p>
+    Where the application sends a prompt to a third-party language-model provider in order to generate a response,
+    it sends only the minimum text needed to fulfil the operator's request, and it does so on the operator's own
+    account and configuration. No bulk mailbox or calendar export is transmitted.
+  </p>
+
+  <h2>6. Retention and deletion</h2>
+  <ul>
+    <li>Local caches can be deleted at any time by removing the application's local data directory.</li>
+    <li>
+      Revoking the application's access at
+      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>
+      immediately invalidates the stored OAuth tokens; the application then loses all Google access.
+    </li>
+    <li>Uninstalling the application removes any remaining local copies of Google user data.</li>
+  </ul>
+
+  <h2>7. Security</h2>
+  <p>
+    Tokens are stored locally on the operator's machine and are never published. The OAuth flow uses Google's
+    standard authorization-code flow over HTTPS. Because the application is single-user and self-hosted, there is
+    no shared multi-tenant database that could expose one user's data to another.
+  </p>
+
+  <h2>8. Children</h2>
+  <p>The application is a personal tool and is not directed to, or intended for use by, children under 13.</p>
+
+  <h2>9. Changes to this policy</h2>
+  <p>
+    Any material change to this policy will be published on this page with a revised "last updated" date.
+  </p>
+
+  <h2>10. Contact</h2>
+  <p>
+    Questions about this policy or about data handling can be sent to
+    <a href="mailto:243826091+allegedly-dev@users.noreply.github.com">243826091+allegedly-dev@users.noreply.github.com</a>.
+  </p>
+
+  <footer>
+    <p><a href="index.html">← Back to Hermes Agent</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
